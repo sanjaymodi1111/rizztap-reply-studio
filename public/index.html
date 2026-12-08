@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RizzTap Reply Studio - Never stuck on what to text</title>
+  <meta name="description" content="Paste any chat, pick a tone and language, and get three reply suggestions you can send in one tap. English, Hindi and Hinglish." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <span class="logo">RizzTap <span class="logo-accent">Reply Studio</span></span>
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="#tones">Tones</a>
+        <a href="#app" class="nav-cta">Try it free</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Never stuck on<br /><span class="gradient-text">what to text.</span></h1>
+      <p class="hero-sub">
+        Paste the chat you just received. Pick a tone. Get three replies you can
+        actually send, in English, Hindi or Hinglish. You stay in control: nothing
+        is ever sent for you.
+      </p>
+      <a href="#app" class="btn btn-primary btn-lg">Get reply ideas</a>
+      <p class="hero-note">Free to try. No sign up needed.</p>
+    </div>
+  </section>
+
+  <section id="how" class="section">
+    <div class="container">
+      <h2>How it works</h2>
+      <div class="cards three">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3>Paste the chat</h3>
+          <p>Copy the messages you received and paste them below. The text is used only to write your replies.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3>Pick tone and language</h3>
+          <p>Flirty, Funny, Professional, Caring and more. Replies come in English, Hindi or Hinglish.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3>Copy and send</h3>
+          <p>Tap a suggestion to copy it. Edit it if you like, then send it yourself in your own chat app.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="app" class="section section-alt">
+    <div class="container">
+      <h2>Try it now</h2>
+      <div class="tool">
+        <label for="chat">The chat you received</label>
+        <textarea id="chat" rows="6" placeholder="Paste the messages here, most recent at the bottom..."></textarea>
+
+        <div class="controls">
+          <div class="control">
+            <label for="tone">Tone</label>
+            <select id="tone">
+              <option>Flirty</option>
+              <option>Funny</option>
+              <option>Romantic</option>
+              <option selected>Friendly</option>
+              <option>Savage</option>
+              <option>Confident</option>
+              <option>Professional</option>
+              <option>Caring</option>
+            </select>
+          </div>
+          <div class="control">
+            <label for="language">Language</label>
+            <select id="language">
+              <option selected>English</option>
+              <option>Hindi</option>
+              <option>Hinglish</option>
+            </select>
+          </div>
+          <button id="go" class="btn btn-primary">Suggest replies</button>
+        </div>
+
+        <div id="status" class="status" hidden></div>
+        <div id="results" class="results"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tones" class="section">
+    <div class="container">
+      <h2>Eight tones, three languages</h2>
+      <p class="section-sub">Same chat, completely different reply. Pick the one that sounds like you.</p>
+      <div class="tone-grid">
+        <span class="tone-chip">Flirty</span>
+        <span class="tone-chip">Funny</span>
+        <span class="tone-chip">Romantic</span>
+        <span class="tone-chip">Friendly</span>
+        <span class="tone-chip">Savage</span>
+        <span class="tone-chip">Confident</span>
+        <span class="tone-chip">Professional</span>
+        <span class="tone-chip">Caring</span>
+      </div>
+      <p class="section-sub">English, Hindi and Hinglish, because that is how India actually texts.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container privacy">
+      <h2>Private by design</h2>
+      <div class="cards two">
+        <div class="card">
+          <h3>You send, not us</h3>
+          <p>RizzTap never sends messages for you. It only suggests. You read, edit and decide.</p>
+        </div>
+        <div class="card">
+          <h3>No account needed</h3>
+          <p>No sign up, no profile, no chat history stored. Paste, get ideas, done.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>RizzTap Reply Studio. Better conversations, one tap away.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
