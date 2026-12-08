@@ -1,7 +1,3 @@
 {
-  "version": 2,
-  "rewrites": [
-    { "source": "/api/suggest", "destination": "/api/suggest.js" },
-    { "source": "/(.*)", "destination": "/public/$1" }
-  ]
+  "version": 2
 }
