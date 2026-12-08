@@ -1,0 +1,11 @@
+{
+  "name": "rizztap-reply-studio",
+  "version": "1.0.0",
+  "description": "Paste a chat, pick a tone and language, get reply suggestions. Web app with AI inside.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
